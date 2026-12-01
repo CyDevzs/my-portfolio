@@ -1,0 +1,92 @@
+* {
+  font-family: Arial, sans-serif;
+}
+
+.about-container {
+  padding: 35px 25px;
+}
+
+.page-heading {
+  margin-bottom: 30px;
+}
+
+.heading-title {
+  color: rgb(248, 250, 252);
+  font-size: 35px;
+}
+
+.heading-description {
+  color: rgb(148, 163, 184);
+  font-size: 16px;
+}
+
+.personal-info-tab {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-card {
+  background-color: rgb(23, 35, 65);
+  border: 2px solid rgb(32, 49, 90);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.card-title {
+  color: rgb(6, 182, 212);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.info-item {
+  margin-bottom: 18px;
+}
+
+.info-label {
+  color: rgb(148, 163, 184);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.info-item p {
+  color: rgb(248, 250, 252);
+  font-size: 17px;
+}
+
+.education-item {
+  border-left: 3px solid rgb(6, 182, 212);
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.education-title {
+  color: rgb(6, 182, 212);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.education-item p {
+  color: rgb(248, 250, 252);
+}
+
+.info-card p {
+  color: rgb(248, 250, 252);
+}
+
+.info-card .card-title {
+  color: rgb(6, 182, 212);
+}
+
+.skill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.skill-level {
+  color: rgb(6, 182, 212);
+  background-color: rgb(15, 23, 42);
+  padding: 8px;
+  border-radius: 10px;
+}
